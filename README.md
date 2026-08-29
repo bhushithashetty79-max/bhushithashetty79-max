@@ -1,5 +1,5 @@
 # 💫 About Me:
-🎓 3rd-year Artificial Intelligence and Machine Learning student<br>💡 Passionate about building practical AI-powered applications — from healthcare ML models to smart finance tools<br>🛠️ Currently working on: brain tumor detection (medical imaging classification), early disease-risk prediction, and Spendora — an AI personal finance assistant<br>📚 Strong foundation in DAA, OS, Machine Learning, OOP, and Theory of Computation<br>🌱 Exploring Agentic AI and always learning something new<br>📫 Connect with me on LinkedIn: /b-r-bhushitha-shetty-280565339
+🎓 3rd-year Artificial Intelligence and Machine Learning student<br>💡 Passionate about building practical AI-powered applications — from healthcare ML models to smart finance tools<br>🛠️ Currently working on: brain tumor detection (medical imaging classification), early disease-risk prediction, and Spendora — an AI personal finance assistant<br>📚 Strong foundation in DAA, OS, Machine Learning, OOP, and Theory of Computation<br>🌱 Exploring Agentic AI and always learning something new<br>📫 Connect with me on LinkedIn
 
 
 ## 🌐 Socials:
